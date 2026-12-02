@@ -1,9 +1,13 @@
 <!-- [![MasterHead](header.jpg)](https://github.com/rashidshamloo/) -->
-<a href="https://github.com/rashidshamloo"><img src="header.jpg" width="100%"></a>
-<hr>
-<h1 align="center">Hi 👋, I'm Rashid Shamloo</h1>
+<!--<a href="https://github.com/rashidshamloo"><img src="header.jpg" width="100%"></a>
+<hr>-->
+<h1 align="center">Rashid Shamloo</h1>
 
-<div align="center"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=E5C07B&width=700&height=60&lines=A+passionate+frontend+developer+and+avid+learner" alt="Typing SVG" width="700" /></a></div>
+<!-- <div align="center"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=E5C07B&width=700&height=60&lines=A+passionate+frontend+developer+and+avid+learner" alt="Typing SVG" width="700" /></a></div> -->
+
+<div align="center">I’m a software engineer with a background in full-stack application development, cloud infrastructure, DevOps, and enterprise systems operations. I enjoy working across different layers of technology, from building user-facing applications and backend services to improving infrastructure, deployment pipelines, monitoring, and operational processes.</div>
+
+<hr>
 
 <div align="center"><img src="https://komarev.com/ghpvc/?username=rashidshamloo"> <img src="https://badges.strrl.dev/repos/rashidshamloo"></div>
 
